@@ -1,0 +1,19 @@
+VirusTotel - https://www.virustotal.com/gui/file/ca3f2f81449fcee243a972d97c9f0d8e85c9358887932fa6aefd16f973da5938?nocache=1
+
+This error:
+
+Bkav Pro
+W32.Malware.5963ACE6
+Acronis (Static ML)    Why did she issue such a warning? :
+
+“The executable was built with Go and appears packed/obfuscated 
+so some antivirus engines may falsely flag it through heuristic detection”
+
+
+If you encounter any issues or have questions of your own 
+you can join the Discord server tag me in the chat section and ask
+
+discord.gg/RTpEpdS6WC
+
+
+
